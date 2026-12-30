@@ -98,7 +98,7 @@ input,textarea{font:inherit;color:var(--fg);background:var(--card);border:1px so
 #cats{display:flex;gap:8px;overflow-x:auto;margin:10px 0}
 #cats button{flex:0 0 clamp(90px,11.4vw,125px);padding:4px;border:2px solid transparent;border-radius:10px;font-size:14px;font-weight:700}
 #cats button[aria-pressed="true"]{background:var(--card);color:var(--fg);border-color:var(--accent)}
-#cats img,#cats i{display:flex;width:100%;aspect-ratio:1;object-fit:cover;border-radius:7px;align-items:center;justify-content:center;font-style:normal;font-size:28px;background:var(--stage)}</style></head><body>
+#cats img,#cats i{display:flex;width:100%;aspect-ratio:1;object-fit:cover;border-radius:7px;align-items:center;justify-content:center;font-style:normal;font-size:28px;background:var(--stage)}</style><style>#cats button.slot{border:2px dashed var(--accent);background:transparent;color:var(--accent)}#cats .slot i{background:transparent;font-size:40px}</style></head><body>
 <header class="hero" id="hero"><div class="wrap">
 <div><h1 id="sname">Dương Sneaker</h1><p id="stag">Xem mẫu, chọn size, biết giá ngay.</p><p id="sphone" hidden=""></p><a href="#mau">Xem mẫu giày</a></div>
 <svg viewBox="20 40 200 100" aria-hidden="true"><path d="M30 112V62q22-8 38 4l20-18q14 2 22 14l50 28q42 4 46 22z" fill="#ffd23f"></path><path d="M96 58l-14 16M112 66l-14 16M128 76l-14 14" stroke="#17202b" stroke-width="4" stroke-linecap="round"></path><rect x="26" y="108" width="184" height="20" rx="10" fill="#fff"></rect></svg>
@@ -198,6 +198,11 @@ function cats(){
   const x=(k&&imgs(L[5]).length?L[5]:L.find(y=>imgs(y).length)),u=x&&imgs(x)[0];
   b.innerHTML=(u?`<img src="${small(u)}" alt="">`:"<i>👟</i>")+`<div>${esc(name)}</div>`;
   b.onclick=()=>{cat=k;draw()};$("cats").append(b);
+ }
+ if(editor)for(let i=0;i<2;i++){
+  const b=document.createElement("button");b.type="button";b.className="slot";
+  b.innerHTML="<i>+</i><div>Thêm dòng</div>";
+  b.onclick=()=>{form(null);$("pc").value="";$("pc").focus()};$("cats").append(b);
  }
 }
 function draw(){
