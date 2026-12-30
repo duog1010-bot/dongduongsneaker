@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=356aacaf-6a33-4239-adb6-32047d16a424
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. --><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đông Dương Sneaker</title>
+<style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap">
+<style>
+/* Banner cửa hàng, thanh lọc, rồi thẻ sản phẩm */
+.hero{background:linear-gradient(120deg,#0c1220,#1d3a8a 70%,#1d4ed8);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px)}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding-block:40px}
+.hero h1{font-size:clamp(2.6rem,9vw,4.6rem);letter-spacing:-.02em;text-transform:uppercase}
+.hero p{color:#dbe4ff;font-size:1.05rem}
+.hero a{display:inline-block;margin-top:12px;background:#ffd23f;color:#17202b;font-weight:600;text-decoration:none;padding:10px 20px;border-radius:8px}
+.hero svg{width:min(340px,100%);height:auto;transform:rotate(-10deg)}
+:root{--bg:#eef1f4;--card:#fff;--fg:#17202b;--mute:#5b6776;--line:#d5dce4;--accent:#1d4ed8;--on:#fff;--stage:#e3e8ee}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11161d;--card:#1a212b;--fg:#e8edf3;--mute:#9aa7b6;--line:#2d3745;--accent:#7aa2ff;--on:#0c1220;--stage:#232c38;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#11161d;--card:#1a212b;--fg:#e8edf3;--mute:#9aa7b6;--line:#2d3745;--accent:#7aa2ff;--on:#0c1220;--stage:#232c38;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:15px/1.55 "Be Vietnam Pro",system-ui,sans-serif}
+.wrap{max-width:1040px;margin:auto;padding-block:24px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;margin:0;line-height:1.2;text-wrap:balance}
+h1{font-size:2.2rem}p{margin:6px 0;color:var(--mute)}
+.bar{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0;align-items:center}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+button,select{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:7px 13px;cursor:pointer}
+button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on)}
+button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.item{text-align:left;padding:0;overflow:hidden;display:flex;flex-direction:column;border-radius:12px}
+.stage{background:var(--stage);padding:14px}.stage svg{display:block;width:100%;height:auto}
+.info{padding:12px 14px;display:grid;gap:4px}
+.name{font-weight:600}.price{font-weight:600;color:var(--accent);font-size:1.1rem;font-variant-numeric:tabular-nums}
+.small{font-size:13px;color:var(--mute)}
+dialog{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:14px;width:min(520px,calc(100% - 32px));padding:0}
+dialog::backdrop{background:rgb(0 0 0/.55)}
+.body{padding:18px;display:grid;gap:12px}
+.sw{width:34px;height:34px;border-radius:50%;padding:0}
+.sw[aria-pressed="true"]{outline:3px solid var(--accent);outline-offset:2px}
+:root{--bg:#effcf7;--accent:#0b7a63;--stage:#d9f5ea;--line:#bfe8d9;--pat:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27120%27%20height%3D%27120%27%3E%3Cg%20opacity%3D%270.45%27%3E%3Cpath%20d%3D%27M6%2019a5%205%200%200%201%200-10%206%206%200%200%201%2011.500-1.500A5.800%205.800%200%200%201%2018%2019z%27%20fill%3D%27%2334d3a6%27%20transform%3D%27translate%2812%2014%29%20rotate%28-12%2012%2012%29%27/%3E%3Cpath%20d%3D%27M12%202l2.6%207.400L22%2012l-7.400%202.600L12%2022l-2.6-7.400L2%2012l7.400-2.600z%27%20fill%3D%27%23ffc233%27%20transform%3D%27translate%2876%2034%29%20scale%28.8%29%27/%3E%3Cpath%20d%3D%27M6%2019a5%205%200%200%201%200-10%206%206%200%200%201%2011.500-1.500A5.800%205.800%200%200%201%2018%2019z%27%20fill%3D%27%2367c7e8%27%20transform%3D%27translate%2862%2082%29%20scale%28.7%29%20rotate%2815%2012%2012%29%27/%3E%3Ccircle%20cx%3D%2722%27%20cy%3D%2778%27%20r%3D%274%27%20fill%3D%27%23ffc233%27/%3E%3Ccircle%20cx%3D%27104%27%20cy%3D%27100%27%20r%3D%273%27%20fill%3D%27%2334d3a6%27/%3E%3Ccircle%20cx%3D%2758%27%20cy%3D%2714%27%20r%3D%273%27%20fill%3D%27%2367c7e8%27/%3E%3C/g%3E%3C/svg%3E")}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1c19;--card:#172925;--accent:#5eead4;--stage:#1f3832;--line:#2c4a42;--pat:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27120%27%20height%3D%27120%27%3E%3Cg%20opacity%3D%270.22%27%3E%3Cpath%20d%3D%27M6%2019a5%205%200%200%201%200-10%206%206%200%200%201%2011.500-1.500A5.800%205.800%200%200%201%2018%2019z%27%20fill%3D%27%2334d3a6%27%20transform%3D%27translate%2812%2014%29%20rotate%28-12%2012%2012%29%27/%3E%3Cpath%20d%3D%27M12%202l2.6%207.400L22%2012l-7.400%202.600L12%2022l-2.6-7.400L2%2012l7.400-2.600z%27%20fill%3D%27%23ffc233%27%20transform%3D%27translate%2876%2034%29%20scale%28.8%29%27/%3E%3Cpath%20d%3D%27M6%2019a5%205%200%200%201%200-10%206%206%200%200%201%2011.500-1.500A5.800%205.800%200%200%201%2018%2019z%27%20fill%3D%27%2367c7e8%27%20transform%3D%27translate%2862%2082%29%20scale%28.7%29%20rotate%2815%2012%2012%29%27/%3E%3Ccircle%20cx%3D%2722%27%20cy%3D%2778%27%20r%3D%274%27%20fill%3D%27%23ffc233%27/%3E%3Ccircle%20cx%3D%27104%27%20cy%3D%27100%27%20r%3D%273%27%20fill%3D%27%2334d3a6%27/%3E%3Ccircle%20cx%3D%2758%27%20cy%3D%2714%27%20r%3D%273%27%20fill%3D%27%2367c7e8%27/%3E%3C/g%3E%3C/svg%3E")}}
+:root[data-theme="dark"]{--bg:#0f1c19;--card:#172925;--accent:#5eead4;--stage:#1f3832;--line:#2c4a42;--pat:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27120%27%20height%3D%27120%27%3E%3Cg%20opacity%3D%270.22%27%3E%3Cpath%20d%3D%27M6%2019a5%205%200%200%201%200-10%206%206%200%200%201%2011.500-1.500A5.800%205.800%200%200%201%2018%2019z%27%20fill%3D%27%2334d3a6%27%20transform%3D%27translate%2812%2014%29%20rotate%28-12%2012%2012%29%27/%3E%3Cpath%20d%3D%27M12%202l2.6%207.400L22%2012l-7.400%202.600L12%2022l-2.6-7.400L2%2012l7.400-2.600z%27%20fill%3D%27%23ffc233%27%20transform%3D%27translate%2876%2034%29%20scale%28.8%29%27/%3E%3Cpath%20d%3D%27M6%2019a5%205%200%200%201%200-10%206%206%200%200%201%2011.500-1.500A5.800%205.800%200%200%201%2018%2019z%27%20fill%3D%27%2367c7e8%27%20transform%3D%27translate%2862%2082%29%20scale%28.7%29%20rotate%2815%2012%2012%29%27/%3E%3Ccircle%20cx%3D%2722%27%20cy%3D%2778%27%20r%3D%274%27%20fill%3D%27%23ffc233%27/%3E%3Ccircle%20cx%3D%27104%27%20cy%3D%27100%27%20r%3D%273%27%20fill%3D%27%2334d3a6%27/%3E%3Ccircle%20cx%3D%2758%27%20cy%3D%2714%27%20r%3D%273%27%20fill%3D%27%2367c7e8%27/%3E%3C/g%3E%3C/svg%3E")}
+body{background:var(--bg) var(--pat)}
+.hero{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27120%27%20height%3D%27120%27%3E%3Cg%20opacity%3D%270.55%27%3E%3Cpath%20d%3D%27M6%2019a5%205%200%200%201%200-10%206%206%200%200%201%2011.500-1.500A5.800%205.800%200%200%201%2018%2019z%27%20fill%3D%27%23ffffff%27%20transform%3D%27translate%2812%2014%29%20rotate%28-12%2012%2012%29%27/%3E%3Cpath%20d%3D%27M12%202l2.6%207.400L22%2012l-7.400%202.600L12%2022l-2.6-7.400L2%2012l7.400-2.600z%27%20fill%3D%27%23ffd23f%27%20transform%3D%27translate%2876%2034%29%20scale%28.8%29%27/%3E%3Cpath%20d%3D%27M6%2019a5%205%200%200%201%200-10%206%206%200%200%201%2011.500-1.500A5.800%205.800%200%200%201%2018%2019z%27%20fill%3D%27%23ffffff%27%20transform%3D%27translate%2862%2082%29%20scale%28.7%29%20rotate%2815%2012%2012%29%27/%3E%3Ccircle%20cx%3D%2722%27%20cy%3D%2778%27%20r%3D%274%27%20fill%3D%27%23ffd23f%27/%3E%3Ccircle%20cx%3D%27104%27%20cy%3D%27100%27%20r%3D%273%27%20fill%3D%27%23ffffff%27/%3E%3Ccircle%20cx%3D%2758%27%20cy%3D%2714%27%20r%3D%273%27%20fill%3D%27%23ffffff%27/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(120deg,#0b7a63,#0f9b7e 55%,#14b8a6)}
+.hero p{color:#fff}
+h2,#mau>p,.bar label{text-shadow:0 0 6px var(--bg),0 0 6px var(--bg)}
+dialog h2{text-shadow:none}
+.wrap>h2,#mau>p{width:fit-content;background:var(--card);border-radius:8px;padding:4px 10px}
+:root{--bg:#cdf2e4;--stage:#e4f7f0;--pat:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27480%27%20height%3D%27480%27%3E%3Cg%20fill%3D%27%2364748b%27%20opacity%3D%270.22%27%3E%3Cg%20transform%3D%27translate%2878%2067%29%20rotate%2815%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V62q22-8%2038%204l20-18q14%202%2022%2014l50%2028q42%204%2046%2022z%27/%3E%3Crect%20x%3D%2726%27%20y%3D%27115%27%20width%3D%27184%27%20height%3D%2715%27%20rx%3D%277%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28252%2064%29%20rotate%2811%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M55%20110V30h60l6%2048q14%2016%2058%2022%2024%205%2024%2010z%27/%3E%3Cpath%20d%3D%27M52%20116h154v14H52z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28380%2063%29%20rotate%2820%29%20scale%280.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V62q22-8%2038%204l20-18q14%202%2022%2014l50%2028q42%204%2046%2022z%27/%3E%3Crect%20x%3D%2726%27%20y%3D%27115%27%20width%3D%27184%27%20height%3D%2715%27%20rx%3D%277%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%2873%20223%29%20rotate%2835%29%20scale%280.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V62q22-8%2038%204l20-18q14%202%2022%2014l50%2028q42%204%2046%2022z%27/%3E%3Crect%20x%3D%2726%27%20y%3D%27115%27%20width%3D%27184%27%20height%3D%2715%27%20rx%3D%277%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28254%20225%29%20rotate%28-7%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V78q28-14%2056%204l34-8q44%2020%2082%2026%2014%206%2012%2012zM28%20117h186q2%2011-6%2011H28z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28381%20232%29%20rotate%28-30%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M48%2052q18%2040%2062%2050%2030%204%2046-22%2014%2024%2058%2040%202%208-10%208h-58q-34%200-58-28l-24-12q-22-12-16-36zM46%2080l20%2010-8%2040h-8z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%2884%20387%29%20rotate%2834%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M48%2052q18%2040%2062%2050%2030%204%2046-22%2014%2024%2058%2040%202%208-10%208h-58q-34%200-58-28l-24-12q-22-12-16-36zM46%2080l20%2010-8%2040h-8z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28253%20421%29%20rotate%28-12%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M55%20110V30h60l6%2048q14%2016%2058%2022%2024%205%2024%2010z%27/%3E%3Cpath%20d%3D%27M52%20116h154v14H52z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28401%20384%29%20rotate%2835%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V62q22-8%2038%204l20-18q14%202%2022%2014l50%2028q42%204%2046%2022z%27/%3E%3Crect%20x%3D%2726%27%20y%3D%27115%27%20width%3D%27184%27%20height%3D%2715%27%20rx%3D%277%27/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11302a;--stage:#1f3832;--pat:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27480%27%20height%3D%27480%27%3E%3Cg%20fill%3D%27%23cbd5e1%27%20opacity%3D%270.11%27%3E%3Cg%20transform%3D%27translate%2878%2067%29%20rotate%2815%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V62q22-8%2038%204l20-18q14%202%2022%2014l50%2028q42%204%2046%2022z%27/%3E%3Crect%20x%3D%2726%27%20y%3D%27115%27%20width%3D%27184%27%20height%3D%2715%27%20rx%3D%277%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28252%2064%29%20rotate%2811%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M55%20110V30h60l6%2048q14%2016%2058%2022%2024%205%2024%2010z%27/%3E%3Cpath%20d%3D%27M52%20116h154v14H52z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28380%2063%29%20rotate%2820%29%20scale%280.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V62q22-8%2038%204l20-18q14%202%2022%2014l50%2028q42%204%2046%2022z%27/%3E%3Crect%20x%3D%2726%27%20y%3D%27115%27%20width%3D%27184%27%20height%3D%2715%27%20rx%3D%277%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%2873%20223%29%20rotate%2835%29%20scale%280.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V62q22-8%2038%204l20-18q14%202%2022%2014l50%2028q42%204%2046%2022z%27/%3E%3Crect%20x%3D%2726%27%20y%3D%27115%27%20width%3D%27184%27%20height%3D%2715%27%20rx%3D%277%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28254%20225%29%20rotate%28-7%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V78q28-14%2056%204l34-8q44%2020%2082%2026%2014%206%2012%2012zM28%20117h186q2%2011-6%2011H28z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28381%20232%29%20rotate%28-30%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M48%2052q18%2040%2062%2050%2030%204%2046-22%2014%2024%2058%2040%202%208-10%208h-58q-34%200-58-28l-24-12q-22-12-16-36zM46%2080l20%2010-8%2040h-8z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%2884%20387%29%20rotate%2834%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M48%2052q18%2040%2062%2050%2030%204%2046-22%2014%2024%2058%2040%202%208-10%208h-58q-34%200-58-28l-24-12q-22-12-16-36zM46%2080l20%2010-8%2040h-8z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28253%20421%29%20rotate%28-12%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M55%20110V30h60l6%2048q14%2016%2058%2022%2024%205%2024%2010z%27/%3E%3Cpath%20d%3D%27M52%20116h154v14H52z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28401%20384%29%20rotate%2835%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V62q22-8%2038%204l20-18q14%202%2022%2014l50%2028q42%204%2046%2022z%27/%3E%3Crect%20x%3D%2726%27%20y%3D%27115%27%20width%3D%27184%27%20height%3D%2715%27%20rx%3D%277%27/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}}
+:root[data-theme="dark"]{--bg:#11302a;--stage:#1f3832;--pat:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27480%27%20height%3D%27480%27%3E%3Cg%20fill%3D%27%23cbd5e1%27%20opacity%3D%270.11%27%3E%3Cg%20transform%3D%27translate%2878%2067%29%20rotate%2815%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V62q22-8%2038%204l20-18q14%202%2022%2014l50%2028q42%204%2046%2022z%27/%3E%3Crect%20x%3D%2726%27%20y%3D%27115%27%20width%3D%27184%27%20height%3D%2715%27%20rx%3D%277%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28252%2064%29%20rotate%2811%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M55%20110V30h60l6%2048q14%2016%2058%2022%2024%205%2024%2010z%27/%3E%3Cpath%20d%3D%27M52%20116h154v14H52z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28380%2063%29%20rotate%2820%29%20scale%280.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V62q22-8%2038%204l20-18q14%202%2022%2014l50%2028q42%204%2046%2022z%27/%3E%3Crect%20x%3D%2726%27%20y%3D%27115%27%20width%3D%27184%27%20height%3D%2715%27%20rx%3D%277%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%2873%20223%29%20rotate%2835%29%20scale%280.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V62q22-8%2038%204l20-18q14%202%2022%2014l50%2028q42%204%2046%2022z%27/%3E%3Crect%20x%3D%2726%27%20y%3D%27115%27%20width%3D%27184%27%20height%3D%2715%27%20rx%3D%277%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28254%20225%29%20rotate%28-7%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V78q28-14%2056%204l34-8q44%2020%2082%2026%2014%206%2012%2012zM28%20117h186q2%2011-6%2011H28z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28381%20232%29%20rotate%28-30%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M48%2052q18%2040%2062%2050%2030%204%2046-22%2014%2024%2058%2040%202%208-10%208h-58q-34%200-58-28l-24-12q-22-12-16-36zM46%2080l20%2010-8%2040h-8z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%2884%20387%29%20rotate%2834%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M48%2052q18%2040%2062%2050%2030%204%2046-22%2014%2024%2058%2040%202%208-10%208h-58q-34%200-58-28l-24-12q-22-12-16-36zM46%2080l20%2010-8%2040h-8z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28253%20421%29%20rotate%28-12%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M55%20110V30h60l6%2048q14%2016%2058%2022%2024%205%2024%2010z%27/%3E%3Cpath%20d%3D%27M52%20116h154v14H52z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28401%20384%29%20rotate%2835%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V62q22-8%2038%204l20-18q14%202%2022%2014l50%2028q42%204%2046%2022z%27/%3E%3Crect%20x%3D%2726%27%20y%3D%27115%27%20width%3D%27184%27%20height%3D%2715%27%20rx%3D%277%27/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
+.hero{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27480%27%20height%3D%27480%27%3E%3Cg%20fill%3D%27%23ffffff%27%20opacity%3D%270.13%27%3E%3Cg%20transform%3D%27translate%2873%2095%29%20rotate%2834%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M48%2052q18%2040%2062%2050%2030%204%2046-22%2014%2024%2058%2040%202%208-10%208h-58q-34%200-58-28l-24-12q-22-12-16-36zM46%2080l20%2010-8%2040h-8z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28256%2088%29%20rotate%28-27%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V78q28-14%2056%204l34-8q44%2020%2082%2026%2014%206%2012%2012zM28%20117h186q2%2011-6%2011H28z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28394%2093%29%20rotate%28-6%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V78q28-14%2056%204l34-8q44%2020%2082%2026%2014%206%2012%2012zM28%20117h186q2%2011-6%2011H28z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%2892%20253%29%20rotate%2825%29%20scale%280.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M55%20110V30h60l6%2048q14%2016%2058%2022%2024%205%2024%2010z%27/%3E%3Cpath%20d%3D%27M52%20116h154v14H52z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28232%20258%29%20rotate%28-16%29%20scale%280.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V62q22-8%2038%204l20-18q14%202%2022%2014l50%2028q42%204%2046%2022z%27/%3E%3Crect%20x%3D%2726%27%20y%3D%27115%27%20width%3D%27184%27%20height%3D%2715%27%20rx%3D%277%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28420%20222%29%20rotate%28-15%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M48%2052q18%2040%2062%2050%2030%204%2046-22%2014%2024%2058%2040%202%208-10%208h-58q-34%200-58-28l-24-12q-22-12-16-36zM46%2080l20%2010-8%2040h-8z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%2859%20395%29%20rotate%2825%29%20scale%280.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M30%20112V78q28-14%2056%204l34-8q44%2020%2082%2026%2014%206%2012%2012zM28%20117h186q2%2011-6%2011H28z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28243%20414%29%20rotate%2821%29%20scale%28-0.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M48%2052q18%2040%2062%2050%2030%204%2046-22%2014%2024%2058%2040%202%208-10%208h-58q-34%200-58-28l-24-12q-22-12-16-36zM46%2080l20%2010-8%2040h-8z%27/%3E%3C/g%3E%3Cg%20transform%3D%27translate%28384%20380%29%20rotate%28-18%29%20scale%280.50%20.5%29%20translate%28-120%20-88%29%27%3E%3Cpath%20d%3D%27M55%20110V30h60l6%2048q14%2016%2058%2022%2024%205%2024%2010z%27/%3E%3Cpath%20d%3D%27M52%20116h154v14H52z%27/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"),linear-gradient(120deg,#0b7a63,#0f9b7e 55%,#14b8a6)}
+.stage img{display:block;width:100%;aspect-ratio:3/2;object-fit:contain;border-radius:6px}
+.hero.pic{background-size:cover;background-position:center}.hero.pic svg{display:none}
+.hero h1,.hero p{overflow-wrap:anywhere}
+.admin{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--card);border:2px dashed var(--accent);border-radius:12px;padding:12px;margin-bottom:16px}
+form{display:grid;gap:12px;padding:18px}form label{display:grid;gap:4px;font-size:13px}
+input,textarea{font:inherit;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px;width:100%;min-width:0}
+.primary{background:var(--accent);color:var(--on);border-color:var(--accent)}
+/* 5 ô một hàng */
+.wrap{max-width:1140px}
+.grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.stage{padding:8px}.info{padding:8px 10px;gap:2px}
+.info .name{font-size:13.5px}.info .price{font-size:15px}.info .small{font-size:12px}
+.hero .wrap{padding-block:24px}.hero h1{font-size:clamp(2.2rem,6vw,3.4rem)}.hero svg{width:min(240px,100%)}
+@media (max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){
+#mau{padding-left:8px;padding-right:8px;padding-block:12px 32px}
+.hero svg{display:none}.hero .wrap{padding-block:16px}.hero a{margin-top:4px;padding:6px 14px}.bar{margin:10px 0;gap:8px}.bar button,.bar select{padding:4px 9px;font-size:13px}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.item{border-radius:8px}.stage{padding:3px}.info{padding:4px 5px 6px}
+.info .name{font-size:12.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
+.info .price{font-size:13px;white-space:nowrap;letter-spacing:-.02em}
+.info .small{font-size:11.5px}}
+#q{display:block;margin-bottom:14px;font-size:16px;padding:10px 14px;border-radius:999px}
+.thumbs{display:flex;flex-wrap:wrap;gap:8px}.thumb{padding:3px;font-size:12px;display:grid;gap:2px;justify-items:center}.thumb img{width:58px;height:58px;object-fit:cover;border-radius:5px}.thumb[aria-pressed="true"]{background:var(--accent)}
+#dpic img{max-height:52vh}
+/* ảnh thật phủ kín ô */
+.item .stage{padding:0;aspect-ratio:1/1;display:flex;align-items:center}
+.item .stage img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;border-radius:0}
+.item .stage svg{padding:6px}
+#dpic{padding:0}#dpic img{width:100%;height:auto;max-height:none;aspect-ratio:1/1;object-fit:cover;border-radius:0}
+.item .stage{position:relative;min-width:0}
+.slides{display:flex;width:100%;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.slides::-webkit-scrollbar{display:none}
+.item .slides img{flex:0 0 100%;min-width:0;scroll-snap-align:start}
+.count{position:absolute;right:4px;bottom:4px;background:rgb(0 0 0/.6);color:#fff;font-size:11px;border-radius:99px;padding:1px 7px;pointer-events:none}
+/* giá xanh đậm */
+.price,.info .price{color:#03432f;font-weight:700}
+@media (prefers-color-scheme:dark){.price,.info .price{color:var(--accent)}}
+/* chữ size nhỏ lại */
+.item .info .small{font-size:10px}
+</style>
+<style>.hero.pic{display:block;width:100%;max-width:1100px;margin:0 auto;padding:0;min-height:0;aspect-ratio:1493/640;background-size:cover;background-position:center}
+.hero.pic>*{display:none}
+</style><style>:root{--bg:#d6e6f1;--line:#c3d9e8;--stage:#e8f1f8}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#152531;--line:#2c4252;--stage:#1f3240}}</style><style>#q{height:34px;min-height:0;padding-top:0;padding-bottom:0}
+#cats{display:flex;gap:8px;overflow-x:auto;margin:10px 0}
+#cats button{flex:0 0 clamp(90px,11.4vw,125px);padding:4px;border:2px solid transparent;border-radius:10px;font-size:14px;font-weight:700}
+#cats button[aria-pressed="true"]{background:var(--card);color:var(--fg);border-color:var(--accent)}
+#cats img,#cats i{display:flex;width:100%;aspect-ratio:1;object-fit:cover;border-radius:7px;align-items:center;justify-content:center;font-style:normal;font-size:28px;background:var(--stage)}</style></head><body>
+<header class="hero" id="hero"><div class="wrap">
+<div><h1 id="sname">Dương Sneaker</h1><p id="stag">Xem mẫu, chọn size, biết giá ngay.</p><p id="sphone" hidden=""></p><a href="#mau">Xem mẫu giày</a></div>
+<svg viewBox="20 40 200 100" aria-hidden="true"><path d="M30 112V62q22-8 38 4l20-18q14 2 22 14l50 28q42 4 46 22z" fill="#ffd23f"></path><path d="M96 58l-14 16M112 66l-14 16M128 76l-14 14" stroke="#17202b" stroke-width="4" stroke-linecap="round"></path><rect x="26" y="108" width="184" height="20" rx="10" fill="#fff"></rect></svg>
+</div></header>
+<div class="wrap" id="mau">
+<div class="admin" id="admin" hidden=""><b>Quản lý shop</b><button id="add" class="primary">+ Thêm giày</button><button id="edshop">Đổi banner</button><button id="export">Tải web mới</button><button id="import">Lấy giày từ file cũ</button><input type="file" id="oldfile" accept=".html,.zip" hidden=""><span class="small">Sửa xong nhớ bấm “Tải web mới”.</span></div>
+<input type="search" id="q" placeholder="Tìm tên giày…" aria-label="Tìm tên giày" autocomplete="off">
+<div id="cats" role="group" aria-label="Dòng giày"></div>
+<div class="grid" id="grid"></div>
+<p id="empty" hidden="">Chưa có đôi nào phù hợp. Bạn thử mục hoặc tên khác nhé.</p>
+</div>
+<dialog id="dlg" aria-labelledby="dname"><div class="stage" id="dpic"></div><div class="body">
+<h2 id="dname"></h2><div class="price" id="dprice"></div><div id="ddesc"></div>
+<div id="dcwrap"><div class="small" id="dcolor"></div><div class="row" id="dsw"></div></div>
+<div><div class="small">Chọn size (EU)</div><div class="row" id="dsizes"></div></div>
+<div id="dpick" class="small" aria-live="polite"></div>
+<div class="row" id="downer" hidden=""><button id="edit">Sửa</button><button id="del">Xoá mẫu</button></div>
+<button id="close">Đóng</button></div></dialog>
+<dialog id="pdlg"><form id="pform">
+<h2 id="ptitle">Thêm giày</h2>
+<label>Thêm ảnh giày (tối đa 5, có thể chọn từng ảnh một; ảnh đầu làm ảnh bìa)<input type="file" id="pimg" accept="image/*" multiple=""></label>
+<div class="small" id="pcount"></div><div class="thumbs" id="pthumbs"></div>
+<label>Tên giày<input id="pn" required="" maxlength="80"></label>
+<label>Dòng giày (ví dụ: Jordan, Tiger)<input id="pc" required="" maxlength="30" value="Jordan"></label>
+<label>Giá (đồng)<input id="pp" required="" inputmode="numeric" placeholder="650000"></label>
+<label>Size còn hàng (ví dụ 36-44 hoặc 36-39)<input id="ps" required="" placeholder="36-44"></label>
+<label>Màu<input id="pm" maxlength="60"></label>
+<label>Mô tả<textarea id="pd" rows="2" maxlength="300"></textarea></label>
+<div class="small" id="perr" role="alert"></div>
+<div class="row"><button class="primary" id="psave">Lưu</button><button type="button" id="pcancel">Huỷ</button></div>
+</form></dialog>
+<dialog id="sdlg"><form id="sform">
+<h2>Đổi banner</h2>
+<label>Ảnh banner (nên chọn ảnh ngang)<input type="file" id="simg" accept="image/*"></label>
+<label><span><input type="checkbox" id="sclear" style="width:auto"> Bỏ ảnh, dùng banner xanh mặc định</span></label>
+<label>Tên shop<input id="sn" required="" maxlength="50"></label>
+<label>Câu giới thiệu<input id="st" maxlength="120"></label>
+<label>Số Zalo / điện thoại<input id="sp" maxlength="30"></label>
+<div class="small" id="serr" role="alert"></div>
+<div class="row"><button class="primary" id="ssave">Lưu</button><button type="button" id="scancel">Huỷ</button></div>
+</form></dialog>
+<script type="application/json" id="data">{"shop":{"img":"anh/banner.jpg","name":"Đông Dương Sneaker"},"items":[{"id":"m0","n":"Jd Low Traviss Dior Xám Đỏ","c":"Jordan","p":590000,"s":[36,37,38,39,40,41,42,43,44],"m":"Xám đỏ","d":"Hàng  Best Quality","imgs":["anh/my7507tc-0.jpg","anh/my7507tc-1.jpg","anh/my7507tc-2.jpg","anh/my7507tc-3.jpg"],"t":"sneaker","ci":0,"sample":false},{"id":"m1","n":"Jd Low Traviss Dior Xanh Bò","c":"Jordan","p":590000,"s":[36,37,38,39,40,41,42,43,44],"m":"Xanh Bò","d":"Hàng Best Quality","imgs":["anh/my7507tc-4.jpg","anh/my7507tc-5.jpg","anh/my7507tc-6.jpg","anh/my7507tc-7.jpg","anh/my7507tc-8.jpg"],"t":"sneaker","ci":1,"sample":false},{"id":"m2","n":"JD Low Dongdan Paris","c":"Jordan","p":520000,"s":[36,37,38,39,40,41,42,43,44],"m":"Trắng xám","d":"Hàng  Best Quality 580k\nHàng Likeauth 520k","imgs":["anh/my7507tc-9.jpg","anh/my7507tc-10.jpg","anh/my7507tc-11.jpg","anh/my7507tc-12.jpg","anh/my7507tc-13.jpg"],"t":"loafer","ci":2,"sample":false},{"id":"m3","n":"JD Low Dongdan Kem","c":"Jordan","p":520000,"s":[36,37,38,39,40,41,42,43,44],"m":"Kem","d":"Hàng  Best Quality 580k\nHàng Likeauth 520k","imgs":["anh/my7507tc-14.jpg","anh/my7507tc-15.jpg","anh/my7507tc-16.jpg","anh/my7507tc-17.jpg","anh/my7507tc-18.jpg"],"t":"boot","ci":3,"sample":false},{"id":"m4","n":"Jd Low Blue Sashiko","c":"Jordan","p":520000,"s":[36,37,38,39,40,41,42,43,44],"m":"Xanh đen","d":"Hàng  Best Quality 580k\nHàng Likeauth 520k","imgs":["anh/my7507tc-19.jpg","anh/my7507tc-20.jpg","anh/my7507tc-21.jpg","anh/my7507tc-22.jpg","anh/my7507tc-23.jpg"],"t":"heel","ci":4,"sample":false},{"id":"m5","n":"Jd Low Coconut Milk Black","c":"Jordan","p":520000,"s":[36,37,38,39,40,41,42,43,44],"m":"Đen","d":"Hàng best 580k\nHàng likeauth 520k","imgs":["anh/my7507tc-24.jpg","anh/my7507tc-25.jpg","anh/my7507tc-26.jpg","anh/my7507tc-27.jpg","anh/my7507tc-28.jpg"],"t":"sandal","ci":0,"sample":false},{"id":"m6","n":"Nike JD Low Denim Xanh Xám","c":"Jordan","p":520000,"s":[36,37,38,39,40,41,42,43,44,45],"m":"Xanh Xám","d":"Hàng Best 580\nHàng LA 520","imgs":["anh/my7507tc-29.jpg","anh/my7507tc-30.jpg","anh/my7507tc-31.jpg"],"t":"slide","ci":1,"sample":false},{"id":"m7","n":"Nike JD Low Denim Xanh Nhạt","c":"Jordan","p":520000,"s":[36,37,38,39,40,41,42,43,44],"m":"Xanh nhạt","d":"Hàng Best 580k\nHàng LA 520k","imgs":["anh/my7507tc-32.jpg","anh/my7507tc-33.jpg","anh/my7507tc-34.jpg"],"t":"sneaker","ci":2,"sample":false},{"id":"m8","n":"Nike JD Low Denim Xanh loang","c":"Jordan","p":520000,"s":[36,37,38,39,40,41,42,43,44],"m":"Xanh loang","d":"Hàng Best 580k\nHàng LA 520k","imgs":["anh/my7507tc-35.jpg","anh/my7507tc-36.jpg","anh/my7507tc-37.jpg"],"t":"sneaker","ci":3,"sample":false},{"id":"m9","n":"Jd Low Ngựa 2025","c":"Jordan","p":550000,"s":[36,37,38,39,40,41,42,43,44],"m":"Đỏ","d":"","imgs":["anh/my7507tc-38.jpg","anh/my7507tc-39.jpg","anh/my7507tc-40.jpg"],"t":"loafer","ci":4,"sample":false},{"id":"m10","n":"Jd Low Travis Scott Đen Rêu","c":"Jordan","p":580000,"s":[36,37,38,39,40,41,42,43,44],"m":"Đen rêu","d":"","imgs":["anh/my7507tc-41.jpg","anh/my7507tc-42.jpg","anh/my7507tc-43.jpg"],"t":"boot","ci":0,"sample":false},{"id":"m11","n":"Jd Low Travis Scott Nâu Rêu","c":"Jordan","p":580000,"s":[36,37,38,39,40,41,42,43,44],"m":"Nâu rêu","d":"","imgs":["anh/my7507tc-44.jpg","anh/my7507tc-45.jpg","anh/my7507tc-46.jpg","anh/my7507tc-47.jpg"],"t":"heel","ci":1,"sample":false},{"id":"m12","n":"Jd Low Particle Rose","c":"Jordan","p":480000,"s":[36,37,38,39],"m":"Hồng","d":"","imgs":["anh/my7507tc-48.jpg","anh/my7507tc-49.jpg","anh/my7507tc-50.jpg","anh/my7507tc-51.jpg","anh/my7507tc-52.jpg"],"t":"sandal","ci":2,"sample":false},{"id":"m13","n":"Jd Low Travis Scott Stussy","c":"Jordan","p":580000,"s":[36,37,38,39,40,41,42,43,44],"m":"Trắng","d":"","imgs":["anh/my7507tc-53.jpg","anh/my7507tc-54.jpg","anh/my7507tc-55.jpg","anh/my7507tc-56.jpg","anh/my7507tc-57.jpg"],"t":"slide","ci":3,"sample":false},{"id":"m14","n":"Jd Travis Scott x LV Cam","c":"Jordan","p":590000,"s":[36,37,38,39,40,41,42,43,44],"m":"Trắng","d":"","imgs":["anh/my7507tc-58.jpg","anh/my7507tc-59.jpg","anh/my7507tc-60.jpg","anh/my7507tc-61.jpg","anh/my7507tc-62.jpg"],"t":"sneaker","ci":4,"sample":false},{"id":"m15","n":"Jd Low Fire Red Black","c":"Jordan","p":490000,"s":[36,37,38,39,40,41,42,43,44],"m":"Xám","d":"Hàng Best 580k\nHàng LA 490k","imgs":["anh/my7507tc-63.jpg","anh/my7507tc-64.jpg","anh/my7507tc-65.jpg","anh/my7507tc-66.jpg","anh/my7507tc-67.jpg"],"t":"sneaker","ci":0,"sample":false},{"id":"m16","n":"Jd Low Soft Pearl","c":"Jordan","p":530000,"s":[36,37,38,39,40,41,42,43,44],"m":"Kem","d":"Hàng Best 580k\nHàng LA 530k","imgs":["anh/my7507tc-68.jpg","anh/my7507tc-69.jpg","anh/my7507tc-70.jpg","anh/my7507tc-71.jpg"],"t":"loafer","ci":1,"sample":false}]}</script>
+<script>
+
+// THAY SẢN PHẨM Ở ĐÂY. img: (tuỳ chọn) ảnh thật dạng data: URI hoặc tên file đăng kèm.
+const P=[
+{n:"Sneaker Phố",c:"Sneaker",p:590000,t:"sneaker",s:[38,39,40,41,42,43],d:"Đế cao su êm, hợp đi hằng ngày."},
+{n:"Sneaker Chạy Nhẹ",c:"Sneaker",p:750000,t:"sneaker",s:[39,40,41,42],d:"Thân vải lưới thoáng, trọng lượng nhẹ."},
+{n:"Giày Lười Công Sở",c:"Giày da",p:820000,t:"loafer",s:[39,40,41,42,43,44],d:"Kiểu xỏ chân, dễ phối quần tây."},
+{n:"Boot Cổ Ngắn",c:"Giày da",p:990000,t:"boot",s:[40,41,42,43],d:"Cổ cao vừa mắt cá, đế chống trượt."},
+{n:"Cao Gót Mũi Nhọn",c:"Giày nữ",p:480000,t:"heel",s:[35,36,37,38,39],d:"Gót 7 cm, dáng thanh."},
+{n:"Sandal Quai Ngang",c:"Dép & sandal",p:320000,t:"sandal",s:[36,37,38,39,40],d:"Quai dán điều chỉnh được."},
+{n:"Dép Đi Trong Nhà",c:"Dép & sandal",p:150000,t:"slide",s:[36,37,38,39,40,41,42],d:"Đế xốp mềm, dễ rửa."}];
+// 100 ô mẫu: lặp lại 7 kiểu, đánh số để dễ thay
+const BASE=P.splice(0);for(let i=0;i<100;i++){const b=BASE[i%7];P.push({...b,n:b.n+" "+String(i+1).padStart(2,"0")})}
+const C=[["Đen","#2b2f36"],["Nâu","#8a5a3b"],["Xanh","#3b6fb6"],["Đỏ","#b8434e"],["Kem","#d9c7a3"]];
+const sole='fill="#f7f7f4" stroke="#8b95a1" stroke-width="2"';
+const SH={
+sneaker:c=>`<path d="M30 112V62q22-8 38 4l20-18q14 2 22 14l50 28q42 4 46 22z" fill="${c}"/><path d="M96 58l-14 16M112 66l-14 16M128 76l-14 14" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="26" y="108" width="184" height="20" rx="10" ${sole}/>`,
+loafer:c=>`<path d="M30 116V78q28-14 56 4l34-8q44 20 82 26 14 6 12 16z" fill="${c}"/><path d="M106 79l18 24" stroke="#fff" stroke-opacity=".6" stroke-width="7"/><path d="M28 114h186v8q0 6-8 6H62v-6H48v10H28z" fill="#4a3b30"/>`,
+boot:c=>`<path d="M55 116V30h60l6 48q14 16 58 22 24 5 24 16z" fill="${c}"/><path d="M82 34l4 46h22l-3-46z" fill="#000" opacity=".25"/><path d="M52 112h154v18H130v-6H92v8H52z" fill="#33302d"/>`,
+heel:c=>`<path d="M48 52q18 40 62 50 30 4 46-22 14 24 58 40 2 8-10 8h-58q-34 0-58-28l-24-12q-22-12-16-36z" fill="${c}"/><path d="M46 80l20 10-8 40h-8z" fill="${c}"/>`,
+sandal:c=>`<path d="M62 108q4-46 32-48l12 48zM142 108l8-38q30 2 40 38zM40 108V72h14l8 36z" fill="${c}"/><rect x="28" y="106" width="184" height="18" rx="9" ${sole}/>`,
+slide:c=>`<path d="M96 108q6-50 46-48 36 4 44 48z" fill="${c}"/><path d="M28 108q50-12 100-2h84q8 24-14 24H42q-20 0-14-22z" ${sole}/>`};
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const col=k=>[k%5,(k+2)%5,(k+4)%5];
+const money=v=>Number(v).toLocaleString("vi-VN")+" ₫";
+
+const DATA=$("data"),TEMPLATE="<!doctype html>\n"+document.documentElement.outerHTML;
+let saved=JSON.parse(DATA.textContent);
+const shop=saved.shop||{},items=saved.items||P.map((x,i)=>({...x,id:"m"+i,sample:true,ci:col(i)[0]}));
+const isKey=()=>{let h=2166136261;for(const c of location.hash.slice(1))h=Math.imul(h^c.charCodeAt(0),16777619);return (h>>>0)===1992691817};
+const editor=isKey();
+let cur=null,editing=null,dirty=false;
+const okImg=u=>/^(data:image\/jpeg;base64,[\w+\/=]+|anh\/[\w-]+\.jpg)$/.test(u||"")?u:"";
+const small=u=>u.startsWith("anh/")?u.replace(/\.jpg$/,"-s.jpg"):u;
+const ranges=a=>{const r=[];for(const v of a){const l=r[r.length-1];if(l&&v===l[1]+1)l[1]=v;else r.push([v,v])}return r.map(([p,q])=>p===q?p:p+"-"+q).join(", ")};
+const parseSizes=t=>{const out=new Set();for(const k of t.replace(/\s*[-–]\s*/g,"-").split(/[,;\s]+/)){if(!k)continue;const m=k.match(/^(\d{2})(?:-(\d{2}))?$/);if(!m)return [];const p=+m[1],q=+(m[2]||m[1]);if(q<p)return [];for(let v=p;v<=q;v++)out.add(v)}return [...out].sort((a,b)=>a-b)};
+for(const x of items)if(x.sample){const top=["heel","sandal","slide"].includes(x.t)?39:44;x.s=Array.from({length:top-35},(_,i)=>36+i)}
+const imgs=x=>(x?.imgs||[x?.img]).filter(okImg);
+function pic(x,i=0,full=false){
+ const u=imgs(x)[i];if(u)return `<img src="${full?u:small(u)}" alt="${esc(x.n)}" loading="lazy">`;
+ return `<svg viewBox="0 0 240 160" role="img" aria-label="${esc(x.n)}"><ellipse cx="122" cy="140" rx="96" ry="6" fill="#000" opacity=".12"/>${(SH[x.t]||SH.sneaker)(C[x.ci||0][1])}</svg>`;
+}
+const plain=v=>String(v).normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/Đ/g,"D").toLowerCase();
+let cat="";
+const catKey=x=>String(x.c||"").trim().toLowerCase();
+function cats(){
+ const G=new Map([["",["Tất cả",items]]]);
+ for(const x of items){const k=catKey(x);if(!k)continue;if(!G.has(k))G.set(k,[x.c.trim(),[]]);G.get(k)[1].push(x)}
+ if(!G.has("tiger"))G.set("tiger",["Tiger",[]]);
+ if(!G.has(cat))cat="";
+ $("cats").innerHTML="";
+ for(const [k,[name,L]] of G){
+  const b=document.createElement("button");b.type="button";b.setAttribute("aria-pressed",k===cat);
+  const x=(k&&imgs(L[5]).length?L[5]:L.find(y=>imgs(y).length)),u=x&&imgs(x)[0];
+  b.innerHTML=(u?`<img src="${small(u)}" alt="">`:"<i>👟</i>")+`<div>${esc(name)}</div>`;
+  b.onclick=()=>{cat=k;draw()};$("cats").append(b);
+ }
+}
+function draw(){
+ cats();
+ const words=plain($("q").value).split(/\s+/).filter(Boolean);
+ const L=items.filter(x=>(!cat||catKey(x)===cat)&&words.every(w=>plain(x.n).includes(w)));
+ $("grid").innerHTML="";$("empty").hidden=L.length>0;
+ L.forEach(x=>{const b=document.createElement("button");b.className="item";const n=imgs(x).length;b.innerHTML=`<div class="stage">${n>1?`<div class="slides">${imgs(x).map((u,i)=>pic(x,i)).join("")}</div><span class="count">${n} ảnh</span>`:pic(x)}</div><div class="info"><span class="name">${esc(x.n)}</span><span class="price">${esc(money(x.p))}</span><span class="small">Size ${esc(ranges(x.s))}</span></div>`;b.onclick=()=>open(x);$("grid").append(b)});
+}
+function open(x){
+ cur=x;let sz=null;
+ $("dname").textContent=x.n;$("dprice").textContent=money(x.p);$("ddesc").textContent=x.d||"";
+  $("dpic").innerHTML=pic(x,0,true);$("dcolor").textContent=x.m?"Màu: "+x.m:"";$("dsw").innerHTML="";$("dsw").className="thumbs";
+ const all=imgs(x);if(all.length>1)all.forEach((u,i)=>{const b=document.createElement("button");b.className="thumb";b.setAttribute("aria-label","Ảnh "+(i+1));b.setAttribute("aria-pressed",i===0);const m=document.createElement("img");m.src=small(u);m.alt="";m.loading="lazy";b.append(m);
+  b.onclick=()=>{$("dpic").innerHTML=pic(x,i,true);[...$("dsw").children].forEach(e=>e.setAttribute("aria-pressed",e===b))};$("dsw").append(b)});
+ const up=()=>{[...$("dsizes").children].forEach(b=>b.setAttribute("aria-pressed",+b.textContent===sz));
+  $("dpick").textContent=sz?`Bạn đang xem: ${x.n}, size ${sz}, giá ${money(x.p)}.`+(shop.phone?` Đặt mua: ${shop.phone}`:""):""};
+ $("dsizes").innerHTML="";x.s.forEach(v=>{const b=document.createElement("button");b.textContent=v;b.onclick=()=>{sz=v;up()};$("dsizes").append(b)});
+ $("downer").hidden=!editor;$("del").textContent="Xoá mẫu";delete $("del").dataset.sure;
+ up();$("dlg").showModal();
+}
+function banner(){
+ $("sname").textContent=shop.name||"Dương Sneaker";
+ $("stag").textContent=shop.tag??"Xem mẫu, chọn size, biết giá ngay.";
+ $("sphone").hidden=!shop.phone;$("sphone").textContent=shop.phone?"Zalo / Điện thoại: "+shop.phone:"";
+ const u=okImg(shop.img),h=$("hero");h.classList.toggle("pic",!!u);
+ h.style.backgroundImage=u?`url("${u}")`:"";
+}
+let kept=[];
+function thumbs(){
+ $("pthumbs").innerHTML="";$("pcount").textContent="Đã có "+kept.length+"/5 ảnh";kept.forEach((u,i)=>{const b=document.createElement("button");b.type="button";b.className="thumb";b.setAttribute("aria-label","Bỏ ảnh "+(i+1));const m=document.createElement("img");m.src=u;m.alt="";b.append(m,"✕ Bỏ");b.onclick=()=>{kept.splice(i,1);thumbs()};$("pthumbs").append(b)});
+}
+let busy=false;
+$("pimg").onchange=async()=>{
+ const files=[...$("pimg").files],list=kept;let msg="";busy=true;$("perr").textContent="Đang xử lý ảnh…";
+ for(const f of files){
+  if(list.length>=5){msg="Mỗi mẫu tối đa 5 ảnh. Bỏ bớt nếu muốn thay.";break}
+  try{list.push(await shrink(f,800))}catch(e){msg="Không đọc được "+f.name+". Hãy dùng ảnh JPG hoặc PNG."}
+  if(list===kept)thumbs();
+ }
+ busy=false;$("pimg").value="";$("perr").textContent=msg;
+};
+async function shrink(file,max){
+ const bm=await createImageBitmap(file),r=Math.min(1,max/Math.max(bm.width,bm.height));
+ const c=document.createElement("canvas");c.width=bm.width*r;c.height=bm.height*r;
+ const g=c.getContext("2d");g.fillStyle="#fff";g.fillRect(0,0,c.width,c.height);g.drawImage(bm,0,0,c.width,c.height);
+ return c.toDataURL("image/jpeg",.75);
+}
+function form(x){
+ editing=x;$("pform").reset();$("perr").textContent="";$("ptitle").textContent=x?"Sửa giày":"Thêm giày";
+ if(x){$("pn").value=x.n;$("pc").value=x.c;$("pp").value=x.p;$("ps").value=ranges(x.s);$("pm").value=x.m||"";$("pd").value=x.d||""}
+ kept=imgs(x);thumbs();$("pdlg").showModal();
+}
+$("add").onclick=()=>form(null);
+$("edit").onclick=()=>{$("dlg").close();form(cur)};
+$("del").onclick=()=>{const b=$("del");if(!b.dataset.sure){b.dataset.sure=1;b.textContent="Bấm lần nữa để xoá";return}
+ items.splice(items.indexOf(cur),1);dirty=true;$("dlg").close();draw()};
+$("pform").onsubmit=async e=>{
+ e.preventDefault();
+ const p=+$("pp").value.replace(/[.,\s₫đ]/g,""),sizes=parseSizes($("ps").value);
+ if(!(p>0)||!sizes.length){$("perr").textContent="Kiểm tra lại giá và size, ví dụ 650000 và 36-44.";return}
+ try{
+  if(busy){$("perr").textContent="Ảnh đang được xử lý, bấm Lưu lại sau một chút.";return}
+  const all=[...kept];
+  const v={id:editing?.id||"s"+Date.now(),n:$("pn").value.trim(),c:$("pc").value.trim(),p,s:sizes,m:$("pm").value.trim(),d:$("pd").value.trim(),imgs:all,t:editing?.t||"sneaker",ci:editing?.ci||0,sample:!all.length&&!!editing?.sample};
+  if(editing)items[items.indexOf(editing)]=v;else items.unshift(v);
+  dirty=true;$("pdlg").close();draw();
+ }catch(err){$("perr").textContent="Không đọc được ảnh này. Hãy chọn ảnh JPG hoặc PNG."}
+};
+$("edshop").onclick=()=>{$("sform").reset();$("serr").textContent="";$("sn").value=$("sname").textContent;$("st").value=$("stag").textContent;$("sp").value=shop.phone||"";$("sdlg").showModal()};
+$("sform").onsubmit=async e=>{
+ e.preventDefault();
+ try{const file=$("simg").files[0];if(file)shop.img=await shrink(file,1600);else if($("sclear").checked)shop.img="";
+  Object.assign(shop,{name:$("sn").value.trim(),tag:$("st").value.trim(),phone:$("sp").value.trim()});dirty=true;banner();$("sdlg").close();
+ }catch(err){$("serr").textContent="Không đọc được ảnh này. Hãy chọn ảnh JPG hoặc PNG."}
+};
+// Gói web thành file ZIP: index.html + thư mục anh/
+const CRC=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xedb88320^(n>>>1):n>>>1;return n>>>0});
+function zip(files){
+ const parts=[],dir=[];let off=0;
+ const head=a=>{const out=[];for(const [v,n] of a)for(let i=0;i<n;i++)out.push((v>>>(8*i))&255);return new Uint8Array(out)};
+ for(const [name,data] of files){
+  const nm=new TextEncoder().encode(name);let c=~0;for(const x of data)c=CRC[(c^x)&255]^(c>>>8);c=~c>>>0;
+  const meta=[[20,2],[0,2],[0,2],[0,2],[33,2],[c,4],[data.length,4],[data.length,4],[nm.length,2],[0,2]];
+  parts.push(head([[0x04034b50,4],...meta]),nm,data);
+  dir.push(head([[0x02014b50,4],[20,2],...meta,[0,2],[0,2],[0,2],[0,4],[off,4]]),nm);
+  off+=30+nm.length+data.length;
+ }
+ const size=dir.reduce((n,x)=>n+x.length,0);
+ return new Blob([...parts,...dir,head([[0x06054b50,4],[0,4],[files.length,2],[files.length,2],[size,4],[off,4],[0,2]])],{type:"application/zip"});
+}
+const bytes=async u=>{const r=await fetch(u);if(!r.ok)throw new Error(u);return new Uint8Array(await r.arrayBuffer())};
+async function thumbnail(u){return shrink(await (await fetch(u)).blob(),360)}
+$("export").onclick=async()=>{
+ const btn=$("export");btn.disabled=true;btn.textContent="Đang gói…";
+ try{
+  const files=[],done=new Map();let n=0;const stamp=Date.now().toString(36);
+  const put=async(u,withSmall)=>{
+   if(!okImg(u))return "";if(done.has(u))return done.get(u);
+   let path=u;
+   if(u.startsWith("data:")){path="anh/"+stamp+"-"+(n++)+".jpg";files.push([path,await bytes(u)]);if(withSmall)files.push([small(path),await bytes(await thumbnail(u))])}
+   else{files.push([path,await bytes(path)]);if(withSmall)files.push([small(path),await bytes(small(path))])}
+   done.set(u,path);return path;
+  };
+  const out=[];
+  for(const x of items){const all=[];for(const u of imgs(x))all.push(await put(u,true));const {img,...rest}=x;out.push({...rest,imgs:all})}
+  const json=JSON.stringify({shop:{...shop,img:await put(shop.img,false)},items:out}).replace(/</g,"\\u003c");
+  const html=TEMPLATE.replace(/(<script type="application\/json" id="data">)[\s\S]*?(<\/script>)/,(m,a,b)=>a+json+b);
+  files.unshift(["index.html",new TextEncoder().encode(html)]);
+  const a=document.createElement("a");a.href=URL.createObjectURL(zip(files));a.download="duong-sneaker.zip";a.click();dirty=false;
+ }catch(err){alert("Chưa gói được ảnh. Hãy sửa giày trên link web của bạn (mở bằng mã quản lý), không mở file trên máy.")}
+ btn.disabled=false;btn.textContent="Tải web mới";
+};
+$("import").onclick=()=>$("oldfile").click();
+async function readOld(file){
+ const map=new Map();let text;
+ if(/\.zip$/i.test(file.name)){
+  const u=new Uint8Array(await file.arrayBuffer()),v=new DataView(u.buffer);let o=0;
+  while(o+30<u.length&&v.getUint32(o,true)===0x04034b50){
+   if(v.getUint16(o+8,true))throw 0;
+   const size=v.getUint32(o+18,true),nl=v.getUint16(o+26,true),start=o+30+nl+v.getUint16(o+28,true);
+   map.set(new TextDecoder().decode(u.subarray(o+30,o+30+nl)),u.subarray(start,start+size));o=start+size;
+  }
+  text=new TextDecoder().decode(map.get("index.html"));
+ }else text=await file.text();
+ const d=JSON.parse(text.match(/<script type="application\/json" id="data">([\s\S]*?)<\/script>/)[1]);
+ const toData=async p=>{if(!p||p.startsWith("data:"))return p;const f=map.get(p);if(!f)throw 0;
+  return new Promise(ok=>{const r=new FileReader();r.onload=()=>ok(r.result);r.readAsDataURL(new Blob([f],{type:"image/jpeg"}))})};
+ for(const x of d.items){const all=[];for(const p of imgs(x))all.push(await toData(p));x.imgs=all;delete x.img}
+ if(d.shop?.img)d.shop.img=await toData(d.shop.img);
+ return d;
+}
+$("oldfile").onchange=async e=>{
+ try{const d=await readOld(e.target.files[0]);
+  items.splice(0,items.length,...d.items);Object.assign(shop,d.shop);dirty=true;banner();draw();alert("Đã lấy "+items.length+" mẫu từ file cũ. Nhớ bấm Tải web mới.");
+ }catch(err){alert("Không lấy được giày từ file này. Hãy chọn file duong-sneaker.zip mới nhất bạn đã tải.")}
+ e.target.value="";
+};
+addEventListener("beforeunload",e=>{if(dirty)e.preventDefault()});
+addEventListener("hashchange",()=>{if(!dirty&&isKey())location.reload()});
+$("close").onclick=()=>$("dlg").close();$("pcancel").onclick=()=>$("pdlg").close();$("scancel").onclick=()=>$("sdlg").close();
+$("q").oninput=draw;
+$("admin").hidden=!editor;banner();draw();
+</script></body></html>
